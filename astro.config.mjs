@@ -24,6 +24,8 @@ const translatedEnglishPages = ["/en/", "/en/introduction/", "/en/whoismrrobotap
 // https://astro.build/config
 export default defineConfig({
   site: "https://docs.mrrobot.app",
+  // Sans ce réglage explicite, les tableaux ne sont pas rendus dans les pages MDX.
+  markdown: { gfm: true },
   integrations: [
     sitemap({
       filter: (page) => {
