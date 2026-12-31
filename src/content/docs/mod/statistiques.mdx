@@ -13,7 +13,7 @@ Pour l'historique de modération d'un membre, voir [`/sanctions`](/mod/sanctions
 /statistiques
 ```
 
-Trois boutons (**3j**, **7j**, **14j**) permettent de choisir la période. Toutes les informations ci-dessous suivent la période choisie (7 jours par défaut), sauf les sanctions actives qui reflètent l'état actuel :
+Un menu permet de choisir la période : 3, 7 ou 14 derniers jours. Toutes les informations ci-dessous suivent la période choisie (7 jours par défaut), sauf les sanctions actives qui reflètent l'état actuel :
 
 - Le nombre de sanctions actives en ce moment (bannissements et expulsions temporaires toujours en cours).
 - Le nombre de sanctions posées sur la période.
@@ -24,6 +24,10 @@ Trois boutons (**3j**, **7j**, **14j**) permettent de choisir la période. Toute
 - Un graphique généré localement (aucune donnée envoyée à un service externe) avec, jour par jour, les messages, les messages insultants détectés (filtre classique et IA, chaque message n'étant compté qu'une fois), les signalements, les sanctions (bannissements, expulsions et expulsions temporaires) et le spam bloqué (anti-spam, AutoMod et honeypot). Les messages ont leur propre échelle, à gauche, pour que les autres courbes restent lisibles.
 
 Le bouton **Masquer les messages** retire la courbe des messages du graphique. Il devient **Afficher les messages** pour la remettre, et le choix est conservé quand vous changez de période.
+
+Le bouton **Membres à risque** classe les membres par score de gravité sur la période, avec le même calcul que [`/sanctions`](/mod/sanctions).
+
+Le menu `⋯` contient l'entrée **Partager**, pour partager les statistiques.
 
 ## Arrivées et départs
 

@@ -39,17 +39,21 @@ Vous pouvez également obtenir ces informations en faisant un clic droit sur un 
 
 ## Points de bienveillance
 
-Sous la fiche, un bloc séparé affiche les **points de bienveillance** de la personne et ses compteurs. Le bouton `Historique de bienveillance` remplace ce bloc, sur place, par la liste de ses derniers mouvements, avec un bouton pour revenir au récap. Voir [Points de bienveillance](/utility/bienveillance/).
+Sous la fiche, un bloc séparé affiche les **points de bienveillance** de la personne et ses compteurs. Sur un serveur, une **courbe** montre l'évolution de ses points sur 30 jours, quand il y a eu des mouvements.
+
+Le bouton **Historique** remplace ce bloc, sur place, par ses 40 derniers mouvements au plus, rangés dans des volets par ancienneté (7, 14, 30, 60, 90 jours et plus), avec le solde de chaque période. Le bouton **← Retour au récap** revient en arrière. Le bouton **Comprendre les points** ouvre la page [Points de bienveillance](/utility/bienveillance/).
+
+Les rôles de la personne sont listés seulement si vous avez la permission **Gérer les rôles** : les 3 plus hauts au plus, puis le nombre des autres.
 
 ## Section Modération
 
-Sur un serveur, les modérateurs (permission **Gérer les messages**) voient une section **Modération** sous le profil, visible par eux seuls :
+Sur un serveur, les modérateurs (permission **Gérer les messages**) voient une section **Modération** sous le profil, visible par eux seuls. Ses informations sont rangées dans des volets à déplier :
 
 - un verdict (**SAIN**, **À SURVEILLER** ou **À RISQUE**) avec une explication, et le score de gravité ;
 - le nombre d'évènements par type sur la période choisie (7, 14, 30 ou 90 jours, 30 par défaut). Les boutons de période n'apparaissent pas si le membre n'a aucun historique ;
 - la date du dernier évènement et le nombre d'avertissements actifs, avec les trois derniers listés (date, modérateur, expiration, motif) ;
 - les **signalements reçus** visant le membre, avec un lien vers leur fil de suivi. Ils sont faits par des membres et à examiner : ce ne sont pas des sanctions, contrairement aux avertissements ;
-- des boutons **Voir les avertissements**, **Expulser temporairement** et **Bannir**.
+- un bouton **Voir les avertissements**, et un menu `⋯` avec **Expulser temporairement** et **Bannir**, selon vos permissions.
 
 La même section est affichée seule par [`/sanctions`](/mod/sanctions).
 
@@ -59,11 +63,11 @@ Le bouton remplace la section Modération, sur place, par la liste des avertisse
 
 ### Expulser temporairement
 
-Le bouton ouvre une fenêtre pour choisir une raison (insultes, harcèlement, comportement toxique, spam, désinformation ou autre) et une durée d'expulsion temporaire. Pour la raison **Autre**, remplissez le champ de raison personnalisée de la même fenêtre.
+L'entrée **Expulser temporairement** du menu `⋯` demande la permission **Exclure temporairement des membres**. Elle ouvre une fenêtre pour choisir une raison (insultes, harcèlement, comportement toxique, spam, désinformation ou autre) et une durée d'expulsion temporaire. Pour la raison **Autre**, remplissez le champ de raison personnalisée de la même fenêtre.
 
 ### Bannir
 
-Le bouton **Bannir** ouvre une fenêtre avec :
+L'entrée **Bannir** du menu `⋯` ouvre une fenêtre avec :
 
 - une **raison** à choisir dans la même liste que l'expulsion temporaire, et des **précisions** facultatives (obligatoires pour **Autre**) ;
 - le choix de **supprimer les messages** du membre sur les **7, 14 ou 30** derniers jours, avec la date limite de chaque durée. Par défaut, rien n'est supprimé.
