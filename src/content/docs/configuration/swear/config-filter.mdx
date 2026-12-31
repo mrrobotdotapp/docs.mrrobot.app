@@ -18,11 +18,49 @@ Cliquez sur le bouton **Activer**/**Désactiver** du panneau affiché.
 Même si le filtre est désactivé, vous pouvez toujours configurer les salons qui ne seront pas concernés par celui-ci, ainsi que les rôles.
 Vous avez la liste des insultes affichées dans la [FAQ](/getting-started/faq/#puis-je-avoir-la-liste-des-insultes).
 
-Vous pouvez aussi désactiver le filtre avancé propulsé par l’IA, plus efficace pour détecter les insultes déguisées.
-
 :::note
 Le filtre contre les insultes est activé par défaut.
 :::
+
+## Ce que reconnaît le filtre classique
+
+Le filtre classique compare chaque message à une [liste d'insultes et de menaces](/getting-started/faq/#puis-je-avoir-la-liste-des-insultes). Il reconnaît aussi les déguisements courants :
+
+- les chiffres et symboles à la place des lettres (« sal0pe ») ;
+- les lettres répétées (« connnnard ») ou séparées (« p u t e », « p-u-t-e ») ;
+- les accents, les majuscules, les caractères invisibles et les lettres d'autres alphabets qui ressemblent aux nôtres ;
+- l'élision et le pluriel.
+
+Le message est supprimé. S'il fait entre 51 et 200 caractères, le robot en republie une version masquée, sauf si une tournure interdite de plusieurs mots y resterait lisible.
+
+Les tournures d'incitation au suicide adressées à quelqu'un (« va te pendre », « kys ») sont sanctionnées. Les messages de détresse à la première personne ne sont pas concernés.
+
+## Le filtre IA
+
+Les serveurs qui y ont accès disposent en plus d'un filtre IA, qui analyse le sens des messages. Il fonctionne quand les trois conditions suivantes sont réunies :
+
+1. le filtre classique est activé ;
+2. le bouton **Filtre IA** du panneau `/paramètres insultes` est activé ;
+3. l'évènement **Insulte détectée par l'IA** est activé dans [`/paramètres logs`](/configuration/logs/events/).
+
+Les rôles et salons exemptés le sont aussi pour le filtre IA.
+
+### Ce qu'il détecte
+
+- les insultes et propos dégradants ;
+- les contenus à caractère sexuel ;
+- la violence et les menaces ;
+- le suicide et l'automutilation.
+
+Parler d'abattre un boss ou un dragon, sans viser personne, n'est pas considéré comme une menace.
+
+:::note[Messages de détresse]
+Un message détecté uniquement comme exprimant une détresse n'est ni supprimé ni sanctionné, et n'est rattaché à aucun membre.
+:::
+
+### Données envoyées
+
+L'analyse est confiée à Mistral. Le texte du message lui est envoyé. Quand ce message est douteux, les trois derniers messages du salon (écrits depuis moins de 10 minutes) sont aussi envoyés, sans les pseudos, pour aider à trancher. Le robot ne les enregistre pas. Voir la [politique de confidentialité](https://mrrobot.app/privacy).
 
 ## Permission
 

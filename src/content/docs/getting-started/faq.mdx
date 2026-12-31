@@ -7,6 +7,38 @@ sidebar:
 
 C'est parti pour de tas de questions/réponses ! Si vous ne voyez pas votre question, n'hésitez pas à la demander directement sur le [serveur Discord](https://mrrobot.app/discord) !
 
+## Qu'est-ce que Mr. Robøt ?
+
+Mr. Robøt est un robot Discord français de modération, créé en 2017. Il supprime automatiquement les insultes, bloque le spam et garde des logs (messages supprimés, arrivées et départs de membres, invitations). Il est certifié par Discord.
+
+## Le robot est-il gratuit ?
+
+Oui. Le robot est gratuit, y compris la personnalisation de son avatar, de sa bio et de sa bannière sur votre serveur avec [`/paramètres apparence`](/utility/appearance/).
+
+## Quel est le meilleur robot Discord français de modération ?
+
+Mr. Robøt est un robot Discord 100 % français, créé en 2017 et certifié par Discord, spécialisé dans la modération : filtre d'insultes en français actif par défaut, anti-spam, honeypot, logs et commandes de sanction. Il est gratuit : tout se règle depuis Discord avec `/paramètres`.
+
+## Mr. Robøt est-il un robot multitâche (musique, économie, niveaux) ?
+
+Pas à l'origine : Mr. Robøt se concentre sur la modération et la protection contre le cyber-harcèlement (insultes, spam, logs, signalements, sanctions). Il se combine facilement avec un robot de musique ou de niveaux, et s'améliore régulièrement avec de nouvelles fonctionnalités à chaque version. Retrouvez les nouveautés sur le [changelog](https://mrrobot.app/changelog).
+
+## Le robot fait-il autre chose que de la modération ?
+
+Oui. Il propose aussi des commandes utiles : [`/serveur`](/utility/server/) et [`/profil`](/utility/profil/) pour obtenir des informations, [`/annonce`](/utility/announce/) pour publier un message dans un salon, [`/bienvenue`](/utility/welcome/) pour accueillir un membre et [`/rappel`](/utility/rappel/) pour créer des rappels personnels envoyés en message privé.
+
+## Où sont hébergées les données du robot ?
+
+L'infrastructure se situe à Paris, en France. Pour le détail des données traitées et leur durée de conservation, consultez la [politique de confidentialité](https://mrrobot.app/privacy).
+
+## Mr. Robøt est-il open source ?
+
+Les outils et projets du service sont publiés sur GitHub (organisation `mrrobotdotapp`) et ouverts aux contributions. Voir la [page Open Source](https://mrrobot.app/opensource).
+
+## Comment modérer les insultes sur un serveur Discord ?
+
+Ajoutez Mr. Robøt à votre serveur : un filtre d'insultes est actif par défaut dans tous les salons textuels. Vous pouvez ensuite autoriser certains rôles à écrire des insultes avec la commande [`/paramètres insultes`](/configuration/swear/config-filter/).
+
 ##  Soucis avec le système contre les insultes
 
 - Vérifier si le robot a accès au salon textuel.
@@ -18,16 +50,25 @@ C'est parti pour de tas de questions/réponses ! Si vous ne voyez pas votre ques
 
 Non. Il est pour le moment impossible d'avoir sa propre liste de mots bannis.
 
-## Puis-je avoir la liste des insultes ?
+## Puis-je avoir la liste des insultes ?
 
-Cette liste est celle par défaut.
-Voici donc les insultes :
+Voici la liste utilisée par défaut par le filtre classique. Elle contient des insultes, des menaces et des propos d'incitation au suicide, reproduits tels quels.
 
-> "salope", "sallope", "saloppe", "salo", "putain", "putin", "pute", "putte", "putasse", "pd", "pédé", "pétasse", "tamer", "connard", "conard", "conar", "connasse", "conasse", "connase", "konar", "batard", "batarde", "batar", "fdp", "ntm", "tarlouze", "pédalle", "tg", "sal0pe", "sall0pe", "saloope", "salo0pe", "s@l0pe", "s@lope", "enfoiré", "nazi", "tocard", "bouffon", "pt1", "ptn", "fils de pute", "fils de putes", "fils de p", "3nculé", "c*n", "c0n", "cøn", "c@nn", "c@nne", "c@nnes", "bât@rd", "b@stard", "va te faire foutre", "vtf", "pauvre type", "enculé", "baltringue", "trou d'bal", "sal*p€", "sl*pe", "sa|ope", "salo|pe", "s@lo|pe", "s@l0|pe", "sal@p€", "salp€", "sal$pe", "pedalle", "итм", "pede", "konnard", "taré", "tare", "raclure", "fiotte", "gouine", "travelo", "nique ta mère", "nique ta mere", "sac à merde", "sac a merde", "fils de chien", "c0nnard", "k0nnard", "enkulé", "encul3", "3nkulé", "put1", "p*tain", "p@tain", "b4tard", "batard3", "pd3", "p3d3", "bougnoule", "négro", "negro", "va crever", "ferme ta gueule", "ta gueule", "put3", "salop3", "k0nard", "konnar0", "encul", "encul3r", "youpin", "chinetoque", "sous-merde", "enflure", "je t'encule", "enculer", "t'enculer", "enculerai", "t'enculerai", "enculera", "encules", "enculez", "enculée"
+Il n'est pas nécessaire d'y trouver chaque variante : le robot reconnaît aussi les mots écrits avec des chiffres ou des symboles à la place des lettres, avec des lettres répétées ou séparées, avec ou sans accents. Voir [ce que reconnaît le filtre](/configuration/swear/config-filter/#ce-que-reconnaît-le-filtre-classique).
+
+:::caution
+Cette liste contient des propos offensants.
+:::
+
+> "salope", "sallope", "saloppe", "salo", "putain", "putin", "pute", "putte", "putasse", "pd", "pédé", "pétasse", "tamer", "connard", "conard", "conar", "connasse", "conasse", "connase", "konar", "batard", "batarde", "batar", "fdp", "ntm", "tarlouze", "pédalle", "tg", "sal0pe", "sall0pe", "saloope", "salo0pe", "s@l0pe", "s@lope", "enfoiré", "nazi", "tocard", "bouffon", "pt1", "ptn", "fils de pute", "fils de putes", "fils de p", "3nculé", "c\*n", "c0n", "cøn", "c@nn", "c@nne", "c@nnes", "bât@rd", "b@stard", "va te faire foutre", "vtf", "pauvre type", "enculé", "baltringue", "trou d'bal", "sal\*p€", "sl\*pe", "sa|ope", "salo|pe", "s@lo|pe", "s@l0|pe", "sal@p€", "salp€", "sal$pe", "pedalle", "итм", "pede", "konnard", "taré", "tare", "raclure", "fiotte", "gouine", "travelo", "nique ta mère", "nique ta mere", "sac à merde", "sac a merde", "fils de chien", "c0nnard", "k0nnard", "enkulé", "encul3", "3nkulé", "put1", "p\*tain", "p@tain", "b4tard", "batard3", "pd3", "p3d3", "bougnoule", "négro", "negro", "va crever", "ferme ta gueule", "ta gueule", "put3", "salop3", "k0nard", "konnar0", "encul", "encul3r", "youpin", "chinetoque", "sous-merde", "enflure", "je t'encule", "enculer", "t'enculer", "enculerai", "t'enculerai", "enculera", "encules", "enculez", "enculée", "salopard", "crevure", "trouduc", "ducon", "grognasse", "pouffiasse", "tantouze", "je sais ou tu habites", "je sais ou tu vis", "je sais ou tu dors", "tu vas finir a l'hopital", "tu finis a l'hopital", "faire sauter l'ecole", "faire sauter le lycee", "faire sauter le college", "un flingue au lycee", "une arme au lycee", "sale ordure", "espece d'ordure", "espece de debile", "sale feuj", "me fais bander", "te faire la peau", "tu ne verras pas le matin", "finir au fond d'un trou", "finis au fond d'un trou", "finiras au fond d'un trou", "te buter", "vous buter", "bruler ta voiture", "bruler ta maison", "va te pendre", "allez vous pendre", "tu devrais te pendre", "pends-toi", "pendez-vous", "va te suicider", "allez vous suicider", "tu devrais te suicider", "suicide-toi", "suicide toi", "suicidez-vous", "va te tuer le monde", "tu devrais te tuer", "tue-toi", "va te jeter d'un pont", "jette-toi d'un pont", "va te jeter sous un train", "jette-toi sous un train", "kill yourself", "kys"
 
 ## Soucis avec les logs
 
 Voir la section [Mise en place des logs](/configuration/logs/) pour plus d'informations.
+
+## Peut-on choisir ce que le robot enregistre dans les logs ?
+
+Oui. Avec [`/paramètres logs`](/configuration/logs/events/), vous choisissez quels évènements consigner : messages supprimés, messages contenant des insultes, arrivées et départs de membres, création d'invitations.
 
 ## Puis-je ajouter dans la liste par défaut une insulte ?
 
@@ -35,7 +76,7 @@ Oui ! Vous pouvez faire votre proposition par email ou directement sur le serveu
 
 ## Comment ajouter le robot sur mon serveur Discord ?
 
-Il vous suffit de vous rendre sur la page [d'invitation du robot](https://mrrobot.app/add) et de suivre les instructions.
+Il vous suffit de vous rendre sur la page [d'invitation du robot](https://mrrobot.app/add), de choisir votre serveur, puis d'autoriser les permissions demandées. Vous devez avoir le droit de gérer le serveur. Le robot est actif dès son arrivée.
 
 ## Dois-je faire faire une commande pour activer la modération ?
 
@@ -44,14 +85,38 @@ Si vous désirez faire l'inverse, c'est-à-dire de le désactiver, veuillez suiv
 
 ## Comment Mr. Robøt peut-il améliorer la sécurité de mon serveur Discord ?
 
-Mr. Robøt utilise une intelligence artificielle avancée pour détecter et modérer les comportements inappropriés sur votre serveur Discord.
-Cela permet de maintenir un environnement sûr et convivial pour tous les membres de votre communauté.
+Mr. Robøt supprime les insultes grâce à son [filtre contre les insultes](/configuration/swear/config-filter/), bloque le [spam](/configuration/antispam/) et garde des [logs](/configuration/logs/).
+Les serveurs qui y ont accès disposent en plus d'un [filtre IA](/configuration/swear/config-filter/#le-filtre-ia).
 
 ## Comment configurer les rôles et salons pour limiter l’impact des insultes ?
 
 Vous pouvez configurer les rôles et salons en utilisant les commandes de configuration disponibles dans Mr. Robøt.
 Par exemple, vous pouvez définir des rôles spécifiques qui ont des permissions différentes en matière de modération, ou configurer des salons où certaines règles s'appliquent.
 Pour plus de détails, consultez la section [Configuration des salons](/configuration/swear/config-channels/).
+
+## Le robot protège-t-il contre le spam ?
+
+Oui. Le système anti-spam bloque les messages répétitifs et les comportements abusifs. Vous réglez les seuils et les actions avec [`/paramètres antispam`](/configuration/antispam/).
+
+## Comment fonctionne le honeypot contre les robots spammeurs ?
+
+Vous désignez un salon piège : tout message envoyé dans ce salon entraîne un bannissement immédiat de son auteur. Cela piège les robots spammeurs. Le honeypot se règle avec [`/paramètres honeypot`](/configuration/honeypot/).
+
+## Quelles commandes de modération propose le robot ?
+
+Vous disposez notamment de [`/banid`](/mod/banid/) (bannir depuis un identifiant), [`/clear`](/mod/clear/) (nettoyer un salon), [`/roles`](/mod/roles/) (ajouter ou retirer des rôles), [`/sanctions`](/mod/sanctions/) (fiche de modération d'un membre), [`/signaler`](/utility/signaler/), [`/urgence`](/configuration/urgence/) et [`/statistiques`](/mod/statistiques/). La liste complète est sur la page [liste des commandes](/commands/).
+
+## Comment voir les sanctions et l'historique d'un membre ?
+
+La commande [`/sanctions`](/mod/sanctions/) affiche la fiche de modération d'un membre : sanctions, insultes détectées, spam. Les commandes [`/profil`](/utility/profil/) et [`/whois`](/utility/whois/) donnent aussi des informations sur un compte Discord.
+
+## Les membres peuvent-ils signaler un message à la modération ?
+
+Oui. La commande [`/signaler`](/utility/signaler/) envoie un message à l'équipe de modération. Le signalement se configure avec `/paramètres signalement`.
+
+## Comment activer le mode lent d'urgence dans un salon ?
+
+La commande [`/urgence`](/configuration/urgence/) permet de déclencher puis de lever un mode lent temporaire sur un salon, par exemple en cas de raid ou de flood. Le comportement se règle avec `/paramètres urgence`.
 
 ## C'est quoi les Slash Commands ?
 

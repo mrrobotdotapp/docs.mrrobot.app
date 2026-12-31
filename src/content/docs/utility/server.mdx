@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-La commande `/serveur` permet d'afficher les informations du serveur Discord actuel. Cela inclut des détails tels que le nom du serveur, le nombre de membres, le nombre de salons, la date de création du serveur, et plus encore.
+La commande `/serveur` affiche les informations du serveur Discord actuel. La réponse n'est visible que par vous.
 
 ## Utilisation
 
@@ -13,7 +13,15 @@ La commande `/serveur` permet d'afficher les informations du serveur Discord act
 /serveur
 ```
 
-![Exemple de la commande /serveur](/img/server.png)
+## Contenu
+
+- le nom du serveur, sa description et son icône ;
+- le nombre de membres, avec le nombre de robots quand il peut être compté exactement ;
+- la date de création ;
+- le nombre de salons textuels et vocaux, de rôles, d'emojis, de stickers et de boosts, une information par ligne ;
+- un graphique des arrivées et des départs sur 30 jours, ou sur 90 jours ou un an si le serveur est calme.
+
+Ce qui vaut zéro n'est pas affiché. Sans aucune arrivée ni aucun départ depuis un an, le graphique n'apparaît pas.
 
 ## Permission
 

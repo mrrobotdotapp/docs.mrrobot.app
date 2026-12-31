@@ -1,6 +1,6 @@
 ---
 title: Configurer les avertissements
-description: "Mr. Robøt : définir le seuil d'avertissements qui déclenche une sourdine ou un bannissement automatique, et la durée avant expiration."
+description: "Mr. Robøt : définir le seuil d'avertissements qui déclenche une expulsion temporaire ou un bannissement automatique, et la durée avant expiration."
 sidebar:
   order: 1
 ---
@@ -18,8 +18,8 @@ Les avertissements se posent avec [`/avertissement`](/mod/avertissement). Cette 
     ```
 
 2. Choisir le **seuil** d'avertissements actifs.
-3. Choisir l'**action** au seuil : sourdine ou bannissement.
-4. Pour une sourdine, choisir sa **durée**.
+3. Choisir l'**action** au seuil : expulsion temporaire ou bannissement.
+4. Pour une expulsion temporaire, choisir sa **durée**.
 5. Choisir l'**expiration par défaut** des avertissements.
 6. Activer ou non l'**alerte avant le seuil**.
 </Steps>
@@ -29,8 +29,8 @@ Les avertissements se posent avec [`/avertissement`](/mod/avertissement). Cette 
 | Réglage | Valeurs |
 | --- | --- |
 | Seuil | Aucune action automatique, ou 2, 3, 4, 5, 7, 10 avertissements actifs |
-| Action au seuil | Sourdine ou bannissement |
-| Durée de la sourdine | 10 minutes, 1 heure, 1 jour, 3 jours, 7 jours |
+| Action au seuil | Expulsion temporaire ou bannissement |
+| Durée de l'expulsion temporaire | 10 minutes, 1 heure, 1 jour, 3 jours, 7 jours |
 | Expiration par défaut | 30 jours, 90 jours, 6 mois, 1 an, jamais |
 
 Quand un membre atteint le seuil, l'action choisie est appliquée automatiquement et un log est envoyé. Seuls les avertissements **actifs** comptent : un avertissement expiré ou retiré n'est pas pris en compte.

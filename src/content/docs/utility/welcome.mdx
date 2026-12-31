@@ -3,7 +3,7 @@ title: Souhaiter la bienvenue
 description: Découvrez comment utiliser la commande /bienvenue de Mr. Robøt pour souhaiter la bienvenue aux nouveaux membres de votre serveur.
 ---
 
-La commande permet de souhaiter la bienvenue à travers un message.
+La commande permet de souhaiter la bienvenue, à une personne précise ou sans viser personne.
 
 ## Utilisation
 
@@ -14,9 +14,16 @@ La commande permet de souhaiter la bienvenue à travers un message.
 
 ## Options
 
-- `utilisateur` (facultatif) : la personne à qui vous souhaitez la bienvenue. Elle est mentionnée dans le message.
+- `utilisateur` (facultatif) : la personne à qui vous souhaitez la bienvenue.
 
-La couleur du message est aléatoire.
+| Utilisation | Message publié |
+| --- | --- |
+| Avec une personne | La personne est mentionnée, avec sa photo et une phrase d'accueil |
+| Sans personne | Une seule ligne, sans encadré : « Bienvenue ! » suivi de votre nom |
+
+Avec une personne, votre nom apparaît en petit sous le message et la couleur de l'encadré est aléatoire.
+
+Vous ne pouvez pas vous souhaiter la bienvenue à vous-même, ni la souhaiter à un robot : la commande vous répond alors en privé, et rien n'est publié.
 
 ## Points de bienveillance
 
@@ -24,7 +31,7 @@ Souhaiter la bienvenue rapporte des [points de bienveillance](/utility/bienveill
 
 ## Résultat attendu
 
-Vous recevrez un message de bienvenue de la part de Mr. Robøt.
+Mr. Robøt publie le message de bienvenue dans le salon.
 
 ![Résultat de la commande /bienvenue](/img/welcome/welcome.png)
 
